@@ -4,7 +4,7 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>GOIT-MARKUP-05</title>
+        <title>GOIT-MARKUP-06</title>
 
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
             integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
@@ -38,6 +38,61 @@
                     <li class="contacts-item"><a class="contacts-link" href="tel:+110001111111">+11 (000) 111-11-11</a></li>
                 </ul>
             </address>
+            
+            <button class="burger-btn" type="button" data-menu-open>
+                <svg class="burger-icon" width="24" height="24">
+                    <use href="./images/icons.svg#icon-burger"></use>
+                </svg>
+            </button>
+        </div>
+
+        <div class="mobile-menu" data-menu>
+            <div class="container mobile-menu-container">
+                <button class="mobile-menu-close" data-menu-close>
+                    <svg class="modal-close-icon" width="8" height="8">
+                        <use href="./images/icons.svg#icon-close"></use>
+                    </svg>
+                </button>
+                <nav class="mobile-menu-nav">
+                    <a class="mobile-link current" href="./index.html">Studio</a>
+                    <a class="mobile-link" href="./portfolio.html">Portfolio</a>
+                    <a class="mobile-link" href="./contacts.html">Contacts</a>
+                </nav>
+                <div class="mobile-contacts">
+                    <a class="mobile-tel" href="tel:+110001111111">+11 (000) 111-11-11</a>
+                    <a class="mobile-mail" href="mailto:info@devstudio.com">info@devstudio.com</a>
+                </div>
+                <ul class="mobile-list">
+                    <li class="mobile-item">
+                        <a href="https://www.instagram.com/" target="_blank" class="link">
+                            <svg class="mobile-item-networks" width="24" height="24">
+                                <use href="./images/icons.svg#icon-intagram"></use>
+                            </svg>
+                        </a>
+                    </li>
+                    <li class="mobile-item">
+                        <a href="https://www.twitter.com/" target="_blank" class="link">
+                            <svg class="mobile-item-networks" width="24" height="24">
+                                <use href="./images/icons.svg#icon-twitter"></use>
+                            </svg>
+                        </a>
+                    </li>
+                    <li class="mobile-item">
+                        <a href="https://www.facebook.com/" target="_blank" class="link">
+                            <svg class="mobile-item-networks" width="24" height="24">
+                                <use href="./images/icons.svg#icon-facebook"></use>
+                            </svg>
+                        </a>
+                    </li>
+                    <li class="mobile-item">
+                        <a href="https://www.linkedin.com/" target="_blank" class="link">
+                            <svg class="mobile-item-networks" width="24" height="24">
+                                <use href="./images/icons.svg#icon-linkedin"></use>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
         </div>
     </header>
             
@@ -46,7 +101,7 @@
             <section class="section-hero">
                 <div class="container">
                     <h1 class="section-hero-title">Effective Solutions for Your Business</h1>
-                    <button type="button" class="order-btn">Order Service</button>
+                    <button type="button" class="order-btn" data-modal-open>Order Service</button>
                 </div>
             </section>
             
@@ -57,7 +112,7 @@
                     <ul class="features-list">
                         <li class="features-item">
                             <div class="container-svg">
-                                <svg class="" width="64" height="64">
+                                <svg class="features-svg" width="64" height="64">
                                     <use href="./images/icons.svg#icon-antena"></use>
                                 </svg>
                             </div>
@@ -66,7 +121,7 @@
                         </li>
                         <li class="features-item">
                             <div class="container-svg">
-                                <svg class="" width="64" height="64">
+                                <svg class="features-svg" width="64" height="64">
                                     <use href="./images/icons.svg#icon-clok"></use>
                                 </svg>
                             </div>
@@ -75,7 +130,7 @@
                         </li>
                         <li class="features-item">
                             <div class="container-svg">
-                                <svg class="" width="64" height="64">
+                                <svg class="features-svg" width="64" height="64">
                                     <use href="./images/icons.svg#icon-diograma"></use>
                                 </svg>
                             </div>
@@ -84,7 +139,7 @@
                         </li>
                         <li class="features-item">
                             <div class="container-svg">
-                                <svg class="" width="64" height="64">
+                                <svg class="features-svg" width="64" height="64">
                                     <use href="./images/icons.svg#icon-astronaut"></use>
                                 </svg>
                             </div>
@@ -96,7 +151,7 @@
             </section>
 
             <section class="section-our-team">
-                <div class="container">
+                <div class="container our-team">
                     <h2 class="our-team-title">Our Team</h2>
                     <ul class="our-team-list">
                         <li class="our-team-item">
@@ -251,7 +306,7 @@
                 </div>
             </section>
 
-            <section class="section-portfolio">
+            <!-- <section class="section-portfolio">
                 <div class="container">
                     <h2 class="portfolio-title">Our Portfolio</h2>
                     <ul class="portfolio-list">
@@ -328,11 +383,11 @@
                         </li>
                     </ul>
                 </div>
-            </section>
+            </section> -->
 
         </main>
 
-        <footer class="footer">
+        <!-- <footer class="footer">
             <div class="container-footer">
                 <div class="container-footer-logo">
                     <a class="logo footer-logo" href="./index.html">Web<span class="logo-part">Studio</span></a>
@@ -391,11 +446,11 @@
                     </form>
                 </div>
             </div>
-        </footer>
+        </footer> -->
 
-        <div class="backdrop is-open">
+        <!-- <div class="backdrop is-open" data-modal>
             <div class="modal">
-                <button type="button" class="modal-close-btn">
+                <button type="button" class="modal-close-btn" data-modal-close>
                     <svg class="modal-close-icon" width="8" height="8">
                         <use href="./images/icons.svg#icon-close"></use>
                     </svg>
@@ -484,7 +539,9 @@
                     <button type="submit" class="modal-submit-btn">Send</button>
                 </form>
             </div>
-        </div>
+        </div> -->
+        <script src="./js/modal.js"></script>
+        <script src="./js/data-menu.js"></script>
     </body>
 </html>
   
