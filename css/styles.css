@@ -1007,7 +1007,7 @@ a {
   }
   .container-footer {
     display: flex;
-    max-width: 1440px;
+    max-width: 1158px;
     flex-wrap: wrap;
     column-gap: 0px;
     row-gap: 72px;
